@@ -41,7 +41,13 @@ Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemo
 ![image](https://user-images.githubusercontent.com/78616272/157941018-f7ac2b27-25a7-4f88-8cdf-b519b8f3a62f.png)
 
 
+TRACERT:
 
+Conocido en MAC o Linux como Traceroute es un comando que se ejecuta en el CMD y tiene la capacidad de encontrar y evaluar problemas en la red y conexion ya que da informacion de en que punto esta el error. Por ejemplo si no te conecta una pagina web puede decirte si es problema de tu lado o de la pagina a la que te vas a conectar.
+
+Para usarlo se escribe tracert www.dominioaconectarse.com (o la ip a conectarse tambien)
+
+![image](https://user-images.githubusercontent.com/78616272/157947361-c8ea7a49-bca9-4342-9d52-2d19f3ceb069.png)
 
 
 
