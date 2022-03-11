@@ -34,6 +34,13 @@ Si hago la prueba con la ip de dispositivo que este conectado y activo si hay un
 
 ![image](https://user-images.githubusercontent.com/78616272/157937577-364c4479-d285-46d6-954c-70b749aa963a.png)
 
+En caso de fallos puede reportar perdida de paquetes o no reconocer del todo la ip a la que se le haga ping si ve que no existe.
+
+Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemos y sus funciones
+
+![image](https://user-images.githubusercontent.com/78616272/157941018-f7ac2b27-25a7-4f88-8cdf-b519b8f3a62f.png)
+
+
 
 
 
