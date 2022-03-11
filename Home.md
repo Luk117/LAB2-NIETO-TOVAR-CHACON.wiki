@@ -23,4 +23,24 @@ Si escribimos mal un parametro del ipconfig el mismo windows nos dara que parame
 
 ![image](https://user-images.githubusercontent.com/78616272/157934677-9707eec5-53c3-4582-90a1-2a813738e70e.png)
 
+En el IPCONFIG la importancia es que: "Este comando es más útil en computadoras que están configuradas para obtener una dirección IP automáticamente. Esto permite a los usuarios determinar qué valores de configuración TCP/IP han sido configurados por DHCP, direccionamiento IP privado automático (APIPA) o una configuración alternativa." (Gerend, Ross, Parente, De Los Santos, Jacobs, Plett, Mammen, Poggemeyer, 2021)
 
+
+PING:
+
+Este verifica la conectividad a otro dispositivo TCP/ip enviando solicitudes ICMP (Internet Control Message Protocol). Despues de hacer esto se muestra que respuesta se obtuvo del ping por eso este es util para hacer pruebas de conexion para verifica la comunicacion entre dispositivos
+
+Si hago la prueba con la ip de dispositivo que este conectado y activo si hay una conexion entre el emisor y receptor el CMD mostrara que los paquetes fueron recibidos y da algunos detalles sobre los tiempos para asi reconocer o descartar errores
+
+![image](https://user-images.githubusercontent.com/78616272/157937577-364c4479-d285-46d6-954c-70b749aa963a.png)
+
+
+
+
+
+
+
+
+Biblio
+
+Gerend, J., Ross, E., Parente, J., De Los Santos, M., Jacobs, M., Plett, C., Mammen, B., &amp; Poggemeyer, L. (2021, March 3). Ipconfig. Microsoft Docs - IPCONFIG. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig 
