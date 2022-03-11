@@ -2,9 +2,7 @@
 
 # Parte 1 - Generalidades
 
-En la parte uno se adquiere conocimiento sobre diferentes tipos de comandos de red TCP/IP que se realizan en el CMD de Windows los cuales son:
-
-
+_En la parte uno se adquiere conocimiento sobre diferentes tipos de comandos de red TCP/IP que se realizan en el CMD de Windows los cuales son:_
 
 
 ### IPCONFIG
