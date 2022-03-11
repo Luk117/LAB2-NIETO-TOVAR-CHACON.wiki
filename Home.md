@@ -1,14 +1,14 @@
 Welcome to the LAB2 wiki!
 
 
-Parte 1 - Generalidades
+**# Parte 1 - Generalidades**
 
 En la parte uno se adquiere conocimiento sobre diferentes tipos de comandos de red TCP/IP que se realizan en el CMD de Windows los cuales son:
 
 
 
 
-IPCONFIG
+_## IPCONFIG_
 
 Ip config es un comando con el cual muestra los valores de la configuracion TCP/IP y realiza una actualizacion del DHCP y DNS. Este muestra la el protocolo de internet v.4 (ipv4), el protocolo de internet 6 (ipv6), la mascara subnet y el default gateway de los diferentes adaptadores que este usando el PC. Por ejemplo mi laptop tiene los datos de el adaptador de wifi ya que no estoy conectado por cable de red. Si tuviera el cable de red puesto mostraria los valores tambien en el adaptador ethernet
 
@@ -18,7 +18,7 @@ Ip config es un comando con el cual muestra los valores de la configuracion TCP/
 
 Pero este comando tiene diferentes paramentros que extienden su funcion, el comando ipconfig como tal muestra la configuracion basica TCP/IP de todos los adaptadores pero hay unos parametros que extienden las funciones por ejemplo
 
-IPCONFIG /ALL:
+### IPCONFIG /ALL:
 
 Muestra toda la configuracion TCP/IP en vez de la basica 
 
@@ -32,7 +32,7 @@ En el IPCONFIG la importancia es que: "Este comando es más útil en computadora
 
 
 
-PING:
+_## PING:_
 
 Este verifica la conectividad a otro dispositivo TCP/ip enviando solicitudes ICMP (Internet Control Message Protocol). Despues de hacer esto se muestra que respuesta se obtuvo del ping por eso este es util para hacer pruebas de conexion para verifica la comunicacion entre dispositivos
 
@@ -50,7 +50,7 @@ Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemo
 
 
 
-TRACERT:
+_## TRACERT:_
 
 Conocido en MAC o Linux como Traceroute es un comando que se ejecuta en el CMD y tiene la capacidad de encontrar y evaluar problemas en la red y conexion ya que da informacion de en que punto esta el error. Por ejemplo si no te conecta una pagina web puede decirte si es problema de tu lado o de la pagina a la que te vas a conectar.
 
@@ -63,7 +63,7 @@ Para usarlo se escribe tracert www.dominioaconectarse.com (o la ip a conectarse 
 
 
 
-NETSTAT: 
+_## NETSTAT:_ 
 
 Este por defecto muestra las conexiones TCP activas, sin embargo, con los parametros muestra mucho mas como por ejemplo estadisticas de ethernet, la tabla de enrutamiento ip (la cual almacena informacion sobre las rutas conectadas directamente y remotas), estadisticas del IPV4 e IPV6
 
@@ -76,7 +76,7 @@ Si ponemos uno erroneo nos mostrara las opciones respectivas
 
 
 
-Pathping:
+_## Pathping:_
 
 Este comando da informacion sobre la latencia de red y la perdida de red en saltos entre la fuente y el destino que se tiene. Este envia variops mensajes de solicitud echo a cada router entre la fuente y el destino por un lapso de tiempo y luego genera unos resultados sobre la perdida de paquetes en determinado router o link.
 
@@ -89,7 +89,7 @@ si pones el comando sin parametros te mostrara que parametros hay, como usarlos 
 
 
 
-TELNET:
+_## TELNET:_
 
 Sirve para conectarse a un equipo usando el servicio de telnet, para usarlo es necesario tener en programas y caracteristicas la funcion activa en ambos equipos, si no esta activa tambien tener windows update activo para que la caracteristica se active
 
@@ -100,7 +100,7 @@ Parámetros del comando Telnet (Microsoft, 2021)
 
 
 
-ROUTE:
+_## ROUTE:_
 
 El comando permite hacer entradas manuales en las tablas de enrutamiento de red. El comando diferencia entre rutas a hosts y rutas a redes interpretando la dirección de red de la variable de destinación la cual es especificada con un nombre simbólico o una dirección numérica.
 
@@ -110,7 +110,7 @@ Si no se usa un parámetro muestra la lista de estos
 
 
 
-ARP:
+_## ARP:_
 
 Segun (Gerend, 2021) Este comando muestra y modifica las entradas en el cache del ARP (Address Resolution Protocol). El cache contiene una o mas tablas que son usadas para guardar direcciones IP y su direccion fisica Ethernet resuelta. Hay una tabla separada para cada ethernet o Token Ring intalada en el PC.
 
@@ -121,7 +121,7 @@ Si no se pone un parametro en el CMD mostrara los parametros
 
 
 
-NBSTAT:
+_## NBSTAT:_
 
 Muestra las conexiones TCP/IP usando el NBT (NetBios over TCP/IP). Este comando ayuda a refrescar el nombre del cache del NetBios y los nombres registrados con el WINS (Windows Internet Name Service) 
 
@@ -133,16 +133,17 @@ El NetBios viene por defecto en las tarjetas de red y esta algo obsoleto por lo 
 
 
 
-NETSH:
+_## NETSH:_
 
 es un comando que permite mostrar o editar la configuración de red del computador en uso. 
 
 Puede configurar el firewall de windows, direcciones IP, gestionar redes LAN Y WLAN, Proteger las infrastructuras de red, detectar errores y repararlos
 
+![image](https://user-images.githubusercontent.com/78616272/157968593-b49151b0-6d3f-49f7-adad-336734181fe8.png)
 
 
 
-Biblio
+**# Biblio**
 
 Gerend, J., Ross, E., Parente, J., De Los Santos, M., Jacobs, M., Plett, C., Mammen, B., &amp; Poggemeyer, L. (2021, March 3). Ipconfig. Microsoft Docs - IPCONFIG. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig 
 
