@@ -18,7 +18,7 @@ Ip config es un comando con el cual muestra los valores de la configuracion TCP/
 
 Pero este comando tiene diferentes paramentros que extienden su funcion, el comando ipconfig como tal muestra la configuracion basica TCP/IP de todos los adaptadores pero hay unos parametros que extienden las funciones por ejemplo
 
-### IPCONFIG /ALL:
+###IPCONFIG /ALL:
 
 Muestra toda la configuracion TCP/IP en vez de la basica 
 
