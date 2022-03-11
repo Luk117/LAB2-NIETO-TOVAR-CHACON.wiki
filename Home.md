@@ -51,6 +51,17 @@ Para usarlo se escribe tracert www.dominioaconectarse.com (o la ip a conectarse 
 
 "Tracert utiliza el campo Time To Live (TTL) de la cabecera IP. Se trata de un número entero que va siendo disminuyendo en cada nodo por el que pasa el paquete que envías, y que cuando llega al valor 0 es descartado" (Fernández, 2020)
 
+NETSTAT: 
+
+Este por defecto muestra las conexiones TCP activas, sin embargo, con los parametros muestra mucho mas como por ejemplo estadisticas de ethernet, la tabla de enrutamiento ip (la cual almacena informacion sobre las rutas conectadas directamente y remotas), estadisticas del IPV4 e IPV6
+
+En el CMD este a diferencia de el ipconfig usa un - en vez de un / para sus parametros
+
+Si ponemos uno erroneo nos mostrara las opciones respectivas
+
+![image](https://user-images.githubusercontent.com/78616272/157949188-42c06e9f-abcf-449c-a8d1-08fecf384ea7.png)
+
+
 
 
 
