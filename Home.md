@@ -1,5 +1,4 @@
-Welcome to the LAB2 wiki!
-
+# PRÁCTICA DE LABORATORIO No. 2 - Diagnóstico defuncionamiento de una Red LAN empleando Comandos de RedTCP/IP**
 
 # Parte 1 - Generalidades
 
