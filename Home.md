@@ -49,6 +49,8 @@ Para usarlo se escribe tracert www.dominioaconectarse.com (o la ip a conectarse 
 
 ![image](https://user-images.githubusercontent.com/78616272/157947361-c8ea7a49-bca9-4342-9d52-2d19f3ceb069.png)
 
+"Tracert utiliza el campo Time To Live (TTL) de la cabecera IP. Se trata de un número entero que va siendo disminuyendo en cada nodo por el que pasa el paquete que envías, y que cuando llega al valor 0 es descartado" (Fernández, 2020)
+
 
 
 
@@ -57,3 +59,5 @@ Para usarlo se escribe tracert www.dominioaconectarse.com (o la ip a conectarse 
 Biblio
 
 Gerend, J., Ross, E., Parente, J., De Los Santos, M., Jacobs, M., Plett, C., Mammen, B., &amp; Poggemeyer, L. (2021, March 3). Ipconfig. Microsoft Docs - IPCONFIG. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig 
+
+Fernéndez, Y. (2020, July 13). Tracert o traceroute: Qué es, cómo funciona o cómo se utiliza. Xataka. Retrieved March 11, 2022, from https://www.xataka.com/basics/tracert-traceroute-que-como-funciona-como-se-utiliza 
