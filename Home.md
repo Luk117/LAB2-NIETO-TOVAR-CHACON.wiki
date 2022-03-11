@@ -72,7 +72,14 @@ si pones el comando sin parametros te mostrara que parametros hay, como usarlos 
 ![image](https://user-images.githubusercontent.com/78616272/157952935-e56b8970-8e70-4c1c-9d96-a81017f205aa.png)
 
 
+TELNET:
 
+Sirve para conectarse a un equipo usando el servicio de telnet, para usarlo es necesario tener en programas y caracteristicas la funcion activa en ambos equipos, si no esta activa tambien tener windows update activo para que la caracteristica se active
+
+![image](https://user-images.githubusercontent.com/78616272/157955664-6876fcf2-c7a6-47e2-85eb-fc90fe6b02a2.png)
+
+![image](https://user-images.githubusercontent.com/78616272/157955734-f9ff61a8-d22c-4cbc-be98-0be10c38e4b1.png)
+Parametros del comando Telnet (Microsoft, 2021)
 
 
 
