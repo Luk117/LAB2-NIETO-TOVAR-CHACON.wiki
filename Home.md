@@ -5,7 +5,10 @@ Parte 1 - Generalidades
 
 En la parte uno se adquiere conocimiento sobre diferentes tipos de comandos de red TCP/IP que se realizan en el CMD de Windows los cuales son:
 
-1. IPCONFIG
+
+
+
+IPCONFIG
 
 Ip config es un comando con el cual muestra los valores de la configuracion TCP/IP y realiza una actualizacion del DHCP y DNS. Este muestra la el protocolo de internet v.4 (ipv4), el protocolo de internet 6 (ipv6), la mascara subnet y el default gateway de los diferentes adaptadores que este usando el PC. Por ejemplo mi laptop tiene los datos de el adaptador de wifi ya que no estoy conectado por cable de red. Si tuviera el cable de red puesto mostraria los valores tambien en el adaptador ethernet
 
@@ -26,6 +29,9 @@ Si escribimos mal un parametro del ipconfig el mismo windows nos dara que parame
 En el IPCONFIG la importancia es que: "Este comando es más útil en computadoras que están configuradas para obtener una dirección IP automáticamente. Esto permite a los usuarios determinar qué valores de configuración TCP/IP han sido configurados por DHCP, direccionamiento IP privado automático (APIPA) o una configuración alternativa." (Gerend, Ross, Parente, De Los Santos, Jacobs, Plett, Mammen, Poggemeyer, 2021)
 
 
+
+
+
 PING:
 
 Este verifica la conectividad a otro dispositivo TCP/ip enviando solicitudes ICMP (Internet Control Message Protocol). Despues de hacer esto se muestra que respuesta se obtuvo del ping por eso este es util para hacer pruebas de conexion para verifica la comunicacion entre dispositivos
@@ -41,6 +47,9 @@ Si ponemos el comando ping y un parametro no valido nos dara que opciones tenemo
 ![image](https://user-images.githubusercontent.com/78616272/157941018-f7ac2b27-25a7-4f88-8cdf-b519b8f3a62f.png)
 
 
+
+
+
 TRACERT:
 
 Conocido en MAC o Linux como Traceroute es un comando que se ejecuta en el CMD y tiene la capacidad de encontrar y evaluar problemas en la red y conexion ya que da informacion de en que punto esta el error. Por ejemplo si no te conecta una pagina web puede decirte si es problema de tu lado o de la pagina a la que te vas a conectar.
@@ -51,6 +60,9 @@ Para usarlo se escribe tracert www.dominioaconectarse.com (o la ip a conectarse 
 
 "Tracert utiliza el campo Time To Live (TTL) de la cabecera IP. Se trata de un número entero que va siendo disminuyendo en cada nodo por el que pasa el paquete que envías, y que cuando llega al valor 0 es descartado" (Fernández, 2020)
 
+
+
+
 NETSTAT: 
 
 Este por defecto muestra las conexiones TCP activas, sin embargo, con los parametros muestra mucho mas como por ejemplo estadisticas de ethernet, la tabla de enrutamiento ip (la cual almacena informacion sobre las rutas conectadas directamente y remotas), estadisticas del IPV4 e IPV6
@@ -60,6 +72,9 @@ En el CMD este a diferencia de el ipconfig usa un - en vez de un / para sus para
 Si ponemos uno erroneo nos mostrara las opciones respectivas
 
 ![image](https://user-images.githubusercontent.com/78616272/157949188-42c06e9f-abcf-449c-a8d1-08fecf384ea7.png)
+
+
+
 
 Pathping:
 
@@ -72,6 +87,8 @@ si pones el comando sin parametros te mostrara que parametros hay, como usarlos 
 ![image](https://user-images.githubusercontent.com/78616272/157952935-e56b8970-8e70-4c1c-9d96-a81017f205aa.png)
 
 
+
+
 TELNET:
 
 Sirve para conectarse a un equipo usando el servicio de telnet, para usarlo es necesario tener en programas y caracteristicas la funcion activa en ambos equipos, si no esta activa tambien tener windows update activo para que la caracteristica se active
@@ -79,7 +96,49 @@ Sirve para conectarse a un equipo usando el servicio de telnet, para usarlo es n
 ![image](https://user-images.githubusercontent.com/78616272/157955664-6876fcf2-c7a6-47e2-85eb-fc90fe6b02a2.png)
 
 ![image](https://user-images.githubusercontent.com/78616272/157955734-f9ff61a8-d22c-4cbc-be98-0be10c38e4b1.png)
-Parametros del comando Telnet (Microsoft, 2021)
+Parámetros del comando Telnet (Microsoft, 2021)
+
+
+
+ROUTE:
+
+El comando permite hacer entradas manuales en las tablas de enrutamiento de red. El comando diferencia entre rutas a hosts y rutas a redes interpretando la dirección de red de la variable de destinación la cual es especificada con un nombre simbólico o una dirección numérica.
+
+Si no se usa un parámetro muestra la lista de estos 
+
+![image](https://user-images.githubusercontent.com/78616272/157961112-28043f16-ddc4-42bb-9e49-1461bbc32243.png)
+
+
+
+ARP:
+
+Segun (Gerend, 2021) Este comando muestra y modifica las entradas en el cache del ARP (Address Resolution Protocol). El cache contiene una o mas tablas que son usadas para guardar direcciones IP y su direccion fisica Ethernet resuelta. Hay una tabla separada para cada ethernet o Token Ring intalada en el PC.
+
+Si no se pone un parametro en el CMD mostrara los parametros 
+
+![image](https://user-images.githubusercontent.com/78616272/157963102-11cf9d8b-fcfb-46d3-9ab7-8b22d8ec2bae.png)
+
+
+
+
+NBSTAT:
+
+Muestra las conexiones TCP/IP usando el NBT (NetBios over TCP/IP). Este comando ayuda a refrescar el nombre del cache del NetBios y los nombres registrados con el WINS (Windows Internet Name Service) 
+
+El NetBios viene por defecto en las tarjetas de red y esta algo obsoleto por lo cual también es una vía de ataques de seguridad, permite automizarse con scripts, etc.
+
+![image](https://user-images.githubusercontent.com/78616272/157967677-4bb510c1-bbba-444e-9c1f-d500bd8bd530.png)
+
+
+
+
+
+NETSH:
+
+es un comando que permite mostrar o editar la configuración de red del computador en uso. 
+
+Puede configurar el firewall de windows, direcciones IP, gestionar redes LAN Y WLAN, Proteger las infrastructuras de red, detectar errores y repararlos
+
 
 
 
@@ -87,4 +146,6 @@ Biblio
 
 Gerend, J., Ross, E., Parente, J., De Los Santos, M., Jacobs, M., Plett, C., Mammen, B., &amp; Poggemeyer, L. (2021, March 3). Ipconfig. Microsoft Docs - IPCONFIG. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig 
 
-Fernéndez, Y. (2020, July 13). Tracert o traceroute: Qué es, cómo funciona o cómo se utiliza. Xataka. Retrieved March 11, 2022, from https://www.xataka.com/basics/tracert-traceroute-que-como-funciona-como-se-utiliza 
+Fernéndez, Y. (2020, July 13). Tracert o traceroute: Qué es, cómo funciona o cómo se utiliza. Xataka. Retrieved March 11, 2022, from https://www.xataka.com/basics/tracert-traceroute-que-como-funciona-como-se-utiliza
+
+Gerend, J. (2021, July 29). ARP. Microsoft Docs. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/arp  
