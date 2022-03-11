@@ -61,6 +61,15 @@ Si ponemos uno erroneo nos mostrara las opciones respectivas
 
 ![image](https://user-images.githubusercontent.com/78616272/157949188-42c06e9f-abcf-449c-a8d1-08fecf384ea7.png)
 
+Pathping:
+
+Este comando da informacion sobre la latencia de red y la perdida de red en saltos entre la fuente y el destino que se tiene. Este envia variops mensajes de solicitud echo a cada router entre la fuente y el destino por un lapso de tiempo y luego genera unos resultados sobre la perdida de paquetes en determinado router o link.
+
+Esto es de gran ayuda ya que determina que routers o subnets pueden estar presentando fallas
+
+si pones el comando sin parametros te mostrara que parametros hay, como usarlos y para que sirven:
+
+![image](https://user-images.githubusercontent.com/78616272/157952935-e56b8970-8e70-4c1c-9d96-a81017f205aa.png)
 
 
 
