@@ -12,3 +12,15 @@ Ip config es un comando con el cual muestra los valores de la configuracion TCP/
 ![image](https://user-images.githubusercontent.com/78616272/157933519-eb9fca57-9f0c-47e5-9e64-f95c6436a622.png)
 
 ![image](https://user-images.githubusercontent.com/78616272/157933554-68542065-edca-48c9-beb5-bcb6b28e23cf.png)
+
+Pero este comando tiene diferentes paramentros que extienden su funcion, el comando ipconfig como tal muestra la configuracion basica TCP/IP de todos los adaptadores pero hay unos parametros que extienden las funciones por ejemplo
+
+IPCONFIG /ALL:
+
+Muestra toda la configuracion TCP/IP en vez de la basica 
+
+Si escribimos mal un parametro del ipconfig el mismo windows nos dara que parametros tenemos y que funcion realizan:
+
+![image](https://user-images.githubusercontent.com/78616272/157934677-9707eec5-53c3-4582-90a1-2a813738e70e.png)
+
+
