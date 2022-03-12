@@ -160,6 +160,23 @@ Puede configurar el firewall de windows, direcciones IP, gestionar redes LAN Y W
 
 # **PARTE II**
 
+## a y b)
+![image](https://user-images.githubusercontent.com/78450716/158037837-b491e3ba-d492-4168-950d-2e52a3e2b5b4.png)
+
+
+En este caso el comando ping necesita una dirección ip para saber hacia donde va el mensaje, tambien contiene parametros que describen cuantos mensajes se envían. Como estamos utilizando un nombre para definir la dirección lo que esta en los corchetes es la IP del nombre google.com.co que nos provee un DNS.
+
+En cuanto al mensaje de tiempo de respuesta, se refiere a que el destinatario (google en este caso) se ha demorado demasiado en responder, por lo cual el sistema lo considera como un mensaje perdido, esto denota que puede haber problemas de conexión en la red del emisor o el receptor y es una señal de mala conectividad.
+
+## c)
+![image](https://user-images.githubusercontent.com/78450716/158038407-f2a2e659-9fee-45b5-bc2c-be00fb8e4baa.png)
+
+
+En este ping hay una respuesta la cual contiene ciertas estadísticas, la estadistica Bytes se refiere al tamaño del mensaje que en este caso son 32 Bytes, la segunda estadistica es el tiempo de ida y vuelta del mensaje en milisegundos, cuanto tomó en ir y volver de su destino, la tercera estadística es el TTL o "*Time to live*" que es el tiempo máximo que el mensaje estuvo "*Vivo*" durante todo el proceso.
+
+## d)
+
+
 # Biblio
 
 Gerend, J., Ross, E., Parente, J., De Los Santos, M., Jacobs, M., Plett, C., Mammen, B., &amp; Poggemeyer, L. (2021, March 3). Ipconfig. Microsoft Docs - IPCONFIG. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig 
