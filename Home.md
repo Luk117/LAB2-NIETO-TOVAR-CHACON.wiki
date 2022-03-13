@@ -176,6 +176,13 @@ En este ping hay una respuesta la cual contiene ciertas estadísticas, la estadi
 
 ## d)
 
+![image](https://user-images.githubusercontent.com/78450716/158039065-ca0651fb-f72a-4731-b6fe-e59612c058ab.png)
+
+
+Las direcciones que se ven representan dos dispositivos, una de las direcciones es la Default gateway o en sí un router que esta conectado a la red, la otra dirección sería otro dispositivo que está en la red, un computador u otro dispositivo. La razón por la que las direcciones tienen un tag que dice dinámico significa que estas desapareceran de la caché del ARP pasado un tiempo determinado pues puede cambiar la ip de un dispositivo en el tiempo y por esto el direccionamiento debe poder cambiar.
+
+## e) 
+
 
 # Biblio
 
