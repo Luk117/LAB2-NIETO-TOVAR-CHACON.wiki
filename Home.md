@@ -199,6 +199,16 @@ En este comando se nos muetra la tabla de rutas disponibles para el dispositivo,
 
 ## f)
 
+![image](https://user-images.githubusercontent.com/78450716/158247326-f70c6b7e-c78b-4401-bc0a-97c92058eee0.png)
+
+Este comando permite ver las estadisticas de la red por protocolos, sin embargo el comando netstat por si solo mostraría todos los protocolos de red en uso y sus estadisticas, mientras que colocoar "*netstat -p TCP*" filtra los resultados y muestra sólo las conexiones TCP.
+
+## g)
+
+![image](https://user-images.githubusercontent.com/78450716/158249112-5f188b3d-86a6-4d3a-881a-38e0cf792177.png)
+
+En el comando tracert se hace un mapa de los saltos entre dispositivos que hace un mensaje antes de llegar a su destino, la traza se refiere al proceso de mapear los saltos hasta el destino y el tiempo de transmisión hasta cada uo. El numero de saltos representa cuantas veces fue enrutado antes de llegar al destino, o bien por cuantos dispositivos pasa antes de llegar. los tiempos de >1 ms se refiere al tiempo de vida del paquete hasta llegar a su destino, entre menos se demore mejor debe ser la ruta. Este comando se utiliza cuando se quiere saber cuantos saltos hace un mensaje hasta llegar a un destino específico y cuanto tiempo toma hasta llegar al el. El comando trace route es util utilizarlo cuando se quiere conocer las conexiones y los problemas que tiene un mensaje al ser enviado, reconociendo así problemas en configuración o de conectividad en algún componente de la red.
+
 #  Comandos de red TCP/IP para Linux
 
 ## Ping
