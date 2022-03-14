@@ -183,6 +183,13 @@ Las direcciones que se ven representan dos dispositivos, una de las direcciones 
 
 ## e) 
 
+![image](https://user-images.githubusercontent.com/78450716/158213312-7599a4b4-55e3-4dd0-9665-7bb15330996b.png)
+
+
+En este comando se nos muetra la tabla de rutas disponibles para el dispositivo, esta  tabla nos permite ver varios datos relevantes al ruteo. La dirección de destino es la dirección lógica a la cual direcciona un dispositivo enrutador representado en la dirección IP, la máscara de red es una relación que tiene la IP con una subred, en la cual se divide la ip en subredes, esta máscara muestra la dirección de broadcast. la puerta de acceso se refiere al la dirección lógica (IP) de un dispositivo enrutador, que lleva a otras direcciones o bien que permite acceder a otras rutas. La interfaz se refiere al componente físico que esta conectado a una red con su propia dirección lógica. La métrica es una estadistica numerica que indica cual ruta es mejor o más rápida, preferiblemente la ruta con la metrica mas pequeña es la preferida.
+
+## f)
+
 #  Comandos de red TCP/IP para Linux
 
 ## Ping
