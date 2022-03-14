@@ -235,6 +235,26 @@ Este comando combina las funciones de traceroute y ping en uno solo. Explora la 
 
 ![image]()
 
+## IP config
+
+Se utiliza para configurar y ver el estado de las interfaces de red, asignar direcciones IP, habilitar o deshabilitar interfaces o administrar rutas y otros elementos.
+
+![image]()
+
+## IWconfig
+
+Se utiliza para configurar y ver el estado de las interfaces de red, asignar direcciones IP, habilitar o deshabilitar interfaces o administrar rutas y otros elementos.
+
+## Host
+El comando host sirve para hacer búsqueda de DNS, traducir nombres a direcciones IP y direcciones IP a nombres.
+
+## IPTraf
+
+Este comando se utiliza para analizar a detalle y mostrar estadísticas sobre el tráfico IP de redes que estén activas en el sistema como numero de paquetes y bytes en una conexión TCP, actividad, caídas de tráfico TCP/UDP, etc.  
+
+## Ngrep
+
+Este comando sirve para buscar cadenas de texto e identificar paquetes TCP, UDP e ICMP.
 
 ***
 
@@ -270,3 +290,12 @@ Bibliografía
 A., D. (2018, junio 30). MTR, una herramienta para el análisis de red desde la terminal. Ubunlog. https://ubunlog.com/mtr-herramienta-diagnostico-red/
 
 Castillo, J. A. (2018, diciembre 30). Comando Tracert o Traceroute, qué es y para qué utilizarlo. Profesional Review. https://www.profesionalreview.com/2018/12/30/tracert-traceroute/
+
+Bibliografía
+Albala, A. (2021, marzo 5). Comando de host de Linux explicado para principiantes (8 ejemplos). conpilar.es. https://conpilar.es/comando-de-host-de-linux-explicado-para-principiantes-8-ejemplos/
+
+Antonella. (2021, octubre 29). ¿Qué es el comando Iwconfig en Linux? CompuHoy.com. https://www.compuhoy.com/que-es-el-comando-iwconfig-en-linux/
+
+comando linux grep y comando ngrep - programador clic. (s/f). Programmerclick.com. Recuperado el 14 de marzo de 2022, de https://programmerclick.com/article/63671178444/
+
+Juan. (2021, junio 29). Comando ifconfig de Linux. EXTASSIS NETwork Tutoriales. https://extassisnetwork.com/tutoriales/comando-ifconfig-de-linux/
