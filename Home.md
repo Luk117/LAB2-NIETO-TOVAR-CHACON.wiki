@@ -239,7 +239,7 @@ Este comando combina las funciones de traceroute y ping en uno solo. Explora la 
 
 # CONCLUSIONES
 
-En conclusión por medio de este laboratorio podemos comprender la importancia de los comandos y viendo sus funcionalidades podemos ver que son muy útiles ya que permiten acceder a datos que son importante conocer desde algo simple como por ejemplo una ip o mac hasta incluso comandos que permiten la detección de errores mostrando el lugar donde se detecto la falla. Esto permite un mejor mantenimiento de la red y nos da un control sobre nuestra red y terminal. Si sabemos que una red funciona pero en nuestro equipo no podemos usar los comandos para no solo saber que sucede, tambien para solucionar esa falla que puede estar presentándose en la comunicacion 
+En conclusión por medio de este laboratorio podemos comprender la importancia de los comandos y viendo sus funcionalidades podemos ver que son muy útiles ya que permiten acceder a datos que son importante conocer desde algo simple como por ejemplo una ip o mac hasta incluso comandos que permiten la detección de errores mostrando el lugar donde se detecto la falla. Esto permite un mejor mantenimiento de la red y nos da un control sobre nuestra red y terminal. Si sabemos que una red funciona pero en nuestro equipo no podemos usar los comandos para no solo saber que sucede, tambien para solucionar esa falla que puede estar presentándose en la comunicacion. 
 
 
 # Biblio
