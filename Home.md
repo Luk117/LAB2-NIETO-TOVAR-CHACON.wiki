@@ -183,6 +183,45 @@ Las direcciones que se ven representan dos dispositivos, una de las direcciones 
 
 ## e) 
 
+#  Comandos de red TCP/IP para Linux
+
+## Ping
+
+Sirve para diagnosticar errores de red, medir el tiempo que tardan dos puntos remotos en comunicarse, identificar la dirección IP de un dominio de internet, registrar la disponibilidad de un servidor remoto, investigar si existe conexión en un equipo o ejecutar los comandos en un tiempo 
+determinado.
+
+Este comando envía un conjunto de información a la dirección IP que se especifiqué y este contabiliza el tiempo en el que se recibe una respuesta.
+
+![image]()
+
+## Netstat
+
+Este comando sirve para visualizar las conexiones de red que entran y salen, tablas de enrutamiento y estadísticas sobre las actividades de red. Este comando se puede ejecutar de distintas formas como, por ejemplo:
+
+**nestat – at:  muestra listado de todas las conexiones del puerto TCP**
+**nestat . r: muestra las tablas de enrutamiento**
+**nestat -i: muestra las interfaces de red**
+
+
+
+![image]()
+
+
+## Traceroute
+
+Este comando sirve para detectar problemas de conexión proporcionando información sobre la ruta que toma un paquete enviado desde el equipo hasta un host de destino como una red local o un dominio de internet especifico. Este envía un paquete y en el transcurso solicita a cada un de los routers que estén en el camino información como la dirección IP, nombre de dominio, latencia y tiempo de conexión sobre los nodos que se encuentre. Para utilizarlo en Linux debe descargarse un paquete mediante la terminal de comandos. 
+
+![image]()
+
+## Mtr
+
+Este comando combina las funciones de traceroute y ping en uno solo. Explora la conexión de red entre el sistema local y un host remoto estableciendo la dirección de cada salto de red entre estos dos. Luego de esto, hace ping a cada uno para determinar en enlace de cada equipo, imprime la información sobre la ruta de los paquetes y los tiempos de respuesta. También, genera estadísticas sobre las maquinas que se actualizan en tiempo real.
+
+![image]()
+
+
+
+
 
 # Biblio
 
@@ -191,3 +230,15 @@ Gerend, J., Ross, E., Parente, J., De Los Santos, M., Jacobs, M., Plett, C., Mam
 Fernéndez, Y. (2020, July 13). Tracert o traceroute: Qué es, cómo funciona o cómo se utiliza. Xataka. Retrieved March 11, 2022, from https://www.xataka.com/basics/tracert-traceroute-que-como-funciona-como-se-utiliza
 
 Gerend, J. (2021, July 29). ARP. Microsoft Docs. Retrieved March 11, 2022, from https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/arp  
+
+Bibliografía
+Albala, A. (2021, marzo 15). Comandos de Netstat de Linux con ejemplos. conpilar.es. https://conpilar.es/comandos-de-netstat-de-linux-con-ejemplos/
+
+Top 10 Comandos de red para Linux. (2015, julio 27). NKSistemas. https://nksistemas.com/top-10-comandos-de-red-para-linux/
+
+Yeraldine. (2017, enero 20). Comando ping: Uso y funcionamiento en Linux. Profesional Review. https://www.profesionalreview.com/2017/01/21/comando-ping/
+Bibliografía
+
+A., D. (2018, junio 30). MTR, una herramienta para el análisis de red desde la terminal. Ubunlog. https://ubunlog.com/mtr-herramienta-diagnostico-red/
+
+Castillo, J. A. (2018, diciembre 30). Comando Tracert o Traceroute, qué es y para qué utilizarlo. Profesional Review. https://www.profesionalreview.com/2018/12/30/tracert-traceroute/
