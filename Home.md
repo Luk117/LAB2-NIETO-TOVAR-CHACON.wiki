@@ -2,8 +2,8 @@
 
 _Integrantes:_
 
-_Jose Luis Tovar_
-_Lukas Nieto_
+_Jose Luis Tovar_ /
+_Lukas Nieto_ /
 _Mariana Chacon_
 
 ![image](https://user-images.githubusercontent.com/78616272/158234081-11df0909-5699-4494-bbce-b0f6eb7549b3.png)
