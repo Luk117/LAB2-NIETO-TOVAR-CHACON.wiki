@@ -1,5 +1,14 @@
 # PRÁCTICA DE LABORATORIO No. 2 - Diagnóstico defuncionamiento de una Red LAN empleando Comandos de RedTCP/IP**
 
+_Integrantes:_
+
+_Jose Luis Tovar_
+_Lukas Nieto_
+_Mariana Chacon_
+
+![image](https://user-images.githubusercontent.com/78616272/158234081-11df0909-5699-4494-bbce-b0f6eb7549b3.png)
+
+
 # Parte 1 - Generalidades
 
 _En la parte uno se adquiere conocimiento sobre diferentes tipos de comandos de red TCP/IP que se realizan en el CMD de Windows los cuales son:_
