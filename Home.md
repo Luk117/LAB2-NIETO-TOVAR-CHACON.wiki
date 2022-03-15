@@ -218,53 +218,91 @@ determinado.
 
 Este comando envía un conjunto de información a la dirección IP que se especifiqué y este contabiliza el tiempo en el que se recibe una respuesta.
 
-![image]()
+![image](https://user-images.githubusercontent.com/78554835/158278888-3eeb731e-c539-4fb3-9802-63d743c5f419.png)
+
+
+Imagen tomada de: https://www.profesionalreview.com/wp-content/uploads/2017/01/Captura-de-pantalla-de-2017-01-15-15-42-31.png
 
 ## Netstat
 
 Este comando sirve para visualizar las conexiones de red que entran y salen, tablas de enrutamiento y estadísticas sobre las actividades de red. Este comando se puede ejecutar de distintas formas como, por ejemplo:
 
 **nestat – at:  muestra listado de todas las conexiones del puerto TCP**
+
+![image](https://media.geeksforgeeks.org/wp-content/uploads/stats_tcp_port.png)
+
+Imagen tomada de: https://es.acervolima.com/comando-netstat-en-linux/
+
 **nestat . r: muestra las tablas de enrutamiento**
+
+![image](https://media.geeksforgeeks.org/wp-content/uploads/kernel.png)
+
+Imagen tomada de: https://es.acervolima.com/comando-netstat-en-linux/
+
 **nestat -i: muestra las interfaces de red**
 
+![image](https://media.geeksforgeeks.org/wp-content/uploads/kernel_interface_table.png)
 
+Imagen tomada de: https://es.acervolima.com/comando-netstat-en-linux/
 
-![image]()
 
 
 ## Traceroute
 
 Este comando sirve para detectar problemas de conexión proporcionando información sobre la ruta que toma un paquete enviado desde el equipo hasta un host de destino como una red local o un dominio de internet especifico. Este envía un paquete y en el transcurso solicita a cada un de los routers que estén en el camino información como la dirección IP, nombre de dominio, latencia y tiempo de conexión sobre los nodos que se encuentre. Para utilizarlo en Linux debe descargarse un paquete mediante la terminal de comandos. 
 
-![image]()
+![image](https://www.profesionalreview.com/wp-content/uploads/2018/12/Tracert-paso-09.png)
+
+Imagen tomada de: https://www.profesionalreview.com/2018/12/30/tracert-traceroute/
 
 ## Mtr
 
 Este comando combina las funciones de traceroute y ping en uno solo. Explora la conexión de red entre el sistema local y un host remoto estableciendo la dirección de cada salto de red entre estos dos. Luego de esto, hace ping a cada uno para determinar en enlace de cada equipo, imprime la información sobre la ruta de los paquetes y los tiempos de respuesta. También, genera estadísticas sobre las maquinas que se actualizan en tiempo real.
 
-![image]()
+![image](https://www.linuxadictos.com/wp-content/uploads/mtr-linux-red.jpg.webp)
 
-## IP config
+Imagen tomada de: https://www.linuxadictos.com/mtr-herramienta-diagnostico-red-para-linux.html
+
+## IFconfig
 
 Se utiliza para configurar y ver el estado de las interfaces de red, asignar direcciones IP, habilitar o deshabilitar interfaces o administrar rutas y otros elementos.
 
-![image]()
+![image](https://imperioweb.net/files/styles/max_2600x2600/public/2020-06/ifconfig-list-ubuntu.png?itok=uyg7ZDKd)
+
+Imagen tomada de: https://imperioweb.net/equivalente-del-comando-ipconfig-en-linux
 
 ## IWconfig
 
-Se utiliza para configurar y ver el estado de las interfaces de red, asignar direcciones IP, habilitar o deshabilitar interfaces o administrar rutas y otros elementos.
+Este en cambio sirve para mostrar y modificar los parámetros de la interfaz de red de una operación inalámbrica como el nombre, la frecuencia, SSID. Además de esto muestra estadísticas inalámbricas.
+
+![image](https://imperioweb.net/files/styles/max_2600x2600/public/2020-06/iwconfig-ubuntu-empty.png?itok=RJ7eIZBW)
+
+Imagen tomada de: https://imperioweb.net/equivalente-del-comando-ipconfig-en-linux
 
 ## Host
 El comando host sirve para hacer búsqueda de DNS, traducir nombres a direcciones IP y direcciones IP a nombres.
+
+![image](https://conpilar.es/wp-content/uploads/2021/03/1614976170_317_Comando-de-host-de-Linux-explicado-para-principiantes-8-ejemplos.png?ezimgfmt=rs:722x425/rscb1/ng:webp/ngcb1)
+
+Imagen tomada de: (https://conpilar.es/comando-de-host-de-linux-explicado-para-principiantes-8-ejemplos/)
 
 ## IPTraf
 
 Este comando se utiliza para analizar a detalle y mostrar estadísticas sobre el tráfico IP de redes que estén activas en el sistema como numero de paquetes y bytes en una conexión TCP, actividad, caídas de tráfico TCP/UDP, etc.  
 
+![image](https://www.redeszone.net/app/uploads-redeszone.net/2014/12/IPTraf_Linux_foto_6.png)
+
+Imagen tomada de: https://www.redeszone.net/2014/12/06/monitoriza-tu-red-en-linux-con-iptraf/
+
 ## Ngrep
 
 Este comando sirve para buscar cadenas de texto e identificar paquetes TCP, UDP e ICMP.
+
+![image](https://linuxhint.com/wp-content/uploads/2021/07/What-is-ngrep-and-How-to-Use-It-1.png)
+
+Imagen tomada de: https://linuxhint.com/how-to-use-ngrep/
+
+
 
 ***
 
